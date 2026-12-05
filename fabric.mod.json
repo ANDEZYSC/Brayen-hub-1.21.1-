@@ -1,0 +1,7 @@
+{
+ "schemaVersion":1,"id":"brayenhub","version":"${version}","name":"BRAYEN HUB",
+ "description":"Custom modular Fabric client GUI and HUD for Minecraft 1.21.1.",
+ "authors":["BRAYEN HUB"],"license":"MIT","environment":"client",
+ "entrypoints":{"client":["id.brayenhub.BrayenHubClient"]},
+ "depends":{"fabricloader":">=0.16.5","minecraft":"1.21.1","java":">=21","fabric-api":"*"}
+}
